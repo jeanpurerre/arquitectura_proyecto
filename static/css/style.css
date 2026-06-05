@@ -1,0 +1,36 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:#050b18;color:#fff}
+a{text-decoration:none;color:inherit}
+.login-page{display:flex;justify-content:center;align-items:center;height:100vh;
+background:linear-gradient(135deg,#050b18,#0c1f3d)}
+.login-card{width:420px;background:#101827;padding:40px;border-radius:20px;
+box-shadow:0 0 30px rgba(0,0,0,.4)}
+.login-card h1{margin-bottom:20px}
+.input{width:100%;padding:14px;margin:10px 0;background:#1f2937;color:white;border:none;border-radius:10px}
+.btn{display:inline-block;background:#3b82f6;padding:14px 20px;border-radius:12px;color:white}
+.topbar{height:70px;background:#0b1220;border-bottom:1px solid #243244;display:flex;align-items:center;justify-content:space-between;padding:0 30px}
+.logo{font-size:28px;font-weight:bold}
+.layout{display:flex}
+.sidebar{width:220px;min-height:calc(100vh - 70px);background:#09111f;padding:20px}
+.menu a{display:block;padding:14px;margin-bottom:10px;border-radius:12px;background:#172030}
+.menu a:hover{background:#3b82f6}
+.content{flex:1;padding:25px}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.card{background:linear-gradient(135deg,#162236,#1d2a40);padding:24px;border-radius:20px;border:1px solid #2f415c}
+.weather{min-height:220px}
+.weather h2{font-size:60px}
+.events .event,.alert-box{background:#202b3b;padding:18px;border-radius:15px;margin-top:15px}
+.week{display:flex;gap:10px;margin:20px 0}
+.day{flex:1;background:#202b3b;padding:18px;border-radius:15px;text-align:center}
+.day.active{background:#3b82f6}
+.event-large{margin-top:15px}
+.tag{float:right;padding:8px 12px;border-radius:20px;background:#065f46}
+.alert-page .card{margin-bottom:20px}
+.filter{display:flex;gap:15px}
+.filter select{flex:1;padding:12px;background:#202b3b;color:white;border:none;border-radius:10px}
+.badge{padding:6px 12px;border-radius:20px;background:#7c5a09}
+@media(max-width:900px){
+.grid{grid-template-columns:1fr}
+.sidebar{width:100px}
+}
